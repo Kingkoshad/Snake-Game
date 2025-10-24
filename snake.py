@@ -32,7 +32,7 @@ snake_direction = "RIGHT"
 change_to = snake_direction
 
 score = 0
-WIN_SCORE = 5
+WIN_SCORE = 87
 lives = 3
 
 invincible = False
